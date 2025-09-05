@@ -1,0 +1,18 @@
+{
+  "name": "x4-engine-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "parse:pdf": "node scripts/parse-pdf.cjs",
+    "parse:pdf:csv": "node scripts/parse-pdf.cjs --csv out.csv"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "typescript": "^5.6.3"
+  }
+}

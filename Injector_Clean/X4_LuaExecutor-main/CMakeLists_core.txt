@@ -1,0 +1,96 @@
+cmake_minimum_required(VERSION 3.21)
+project(x4_injector_integrated LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Dependencies (prefer build_injector vcpkg, fallback to Phase2/phase1)
+foreach(prefix "${CMAKE_SOURCE_DIR}/../build_injector/vcpkg_installed/x64-windows" "${CMAKE_SOURCE_DIR}/../Phase2/vcpkg_installed/x64-windows" "${CMAKE_SOURCE_DIR}/../phase1/vcpkg_installed/x64-windows")
+    if (EXISTS "${prefix}/include/spdlog/spdlog.h")
+        list(APPEND EXTRA_INC "${prefix}/include")
+    endif()
+    if (EXISTS "${prefix}/lib/spdlog.lib")
+        list(APPEND EXTRA_LIBS "${prefix}/lib/spdlog.lib")
+    endif()
+    if (EXISTS "${prefix}/lib/lua.lib")
+        set(LUA_LIB "${prefix}/lib/lua.lib")
+    elseif (EXISTS "${prefix}/debug/lib/lua.lib")
+        set(LUA_LIB "${prefix}/debug/lib/lua.lib")
+    endif()
+    if (EXISTS "${prefix}/lib/minhook.x64.lib")
+        list(APPEND EXTRA_LIBS "${prefix}/lib/minhook.x64.lib")
+    endif()
+endforeach()
+
+# Only include core source files - manually specify to avoid problematic files
+set(SRC_FILES
+    src/dllmain.cpp
+    src/force_scan.cpp
+    src/memory/memory_scanner.cpp
+    src/memory/game_data_extractor.cpp
+    src/ipc/pipe_client_simple.cpp
+    src/ipc/pipe_server.cpp
+    src/ipc/ipc_common.cpp
+    src/ipc/ipc_file_logger.cpp
+    src/utils/utils.cpp
+    src/utils/mem.cpp
+    src/utils/console.cpp
+    src/engine/EngineCore.cpp
+)
+
+add_library(x4_injector_integrated SHARED ${SRC_FILES})
+
+# Set output name and extension
+set_target_properties(x4_injector_integrated PROPERTIES
+    OUTPUT_NAME "LuaExecutor"
+    SUFFIX ".dll"
+)
+
+if (EXTRA_INC)
+    target_include_directories(x4_injector_integrated PRIVATE ${EXTRA_INC})
+endif()
+
+# Minimal include paths like backup
+target_include_directories(x4_injector_integrated PRIVATE 
+    src 
+    src/utils 
+    src/memory 
+    src/ipc 
+    src/engine
+)
+
+if (LUA_LIB)
+    target_link_libraries(x4_injector_integrated PRIVATE ${LUA_LIB})
+endif()
+
+# Link essential libraries only
+if (EXTRA_LIBS)
+    target_link_libraries(x4_injector_integrated PRIVATE ${EXTRA_LIBS})
+endif()
+
+# Add Windows system libraries
+target_link_libraries(x4_injector_integrated PRIVATE 
+    Shlwapi.lib
+    Ntdll.lib
+    Advapi32.lib
+    Kernel32.lib
+    User32.lib
+    Shell32.lib
+    Gdi32.lib
+)
+
+# Windows specific - minimal like backup but with UTF-8 fix
+if (MSVC)
+    target_compile_definitions(x4_injector_integrated PRIVATE 
+        _CRT_SECURE_NO_WARNINGS
+    )
+    # Fix UTF-8 compilation issue
+    target_compile_options(x4_injector_integrated PRIVATE /utf-8)
+endif()
+
+# Post-build: Copy DLL to ASI
+add_custom_command(TARGET x4_injector_integrated POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy 
+        $<TARGET_FILE:x4_injector_integrated>
+        ${CMAKE_BINARY_DIR}/Release/LuaExecutor.asi
+    COMMENT "Creating LuaExecutor.asi file"
+)

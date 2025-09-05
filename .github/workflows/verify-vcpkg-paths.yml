@@ -1,0 +1,49 @@
+name: Verify vcpkg paths
+
+on:
+  pull_request:
+    paths:
+      - 'Phase2/**'
+      - 'phase1/**'
+      - 'scripts/**'
+      - '.github/workflows/**'
+  push:
+    branches:
+      - main
+    paths:
+      - 'Phase2/**'
+      - 'phase1/**'
+      - 'scripts/**'
+      - '.github/workflows/**'
+  workflow_dispatch:
+    inputs:
+      BuildDir:
+        description: 'Relative build directory containing generated .vcxproj'
+        required: false
+        default: 'Phase2/engine/build'
+      InstalledDir:
+        description: 'Optional absolute path to vcpkg_installed (overrides secret)'
+        required: false
+        default: ''
+
+jobs:
+  verify-vcpkg-paths:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run vcpkg path verification
+        shell: pwsh
+        env:
+          REPO_INSTALLED_DIR: ${{ secrets.VCPKG_INSTALLED_DIR }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          # Choose BuildDir: input (workflow_dispatch) or default
+          $BuildDir = '${{ github.event.inputs.BuildDir || 'Phase2/engine/build' }}'
+          # Choose InstalledDir: workflow input -> repo secret -> empty
+          $InstalledDir = '${{ github.event.inputs.InstalledDir || '' }}'
+          if (-not $InstalledDir) { $InstalledDir = $env:REPO_INSTALLED_DIR }
+          Write-Host "Using BuildDir: $BuildDir"
+          Write-Host "Using InstalledDir: $InstalledDir"
+          .\scripts\verify_vcpkg_paths.ps1 -RepoRoot "${{ github.workspace }}" -BuildDir $BuildDir -InstalledDir $InstalledDir -FailOnRelativeLibs

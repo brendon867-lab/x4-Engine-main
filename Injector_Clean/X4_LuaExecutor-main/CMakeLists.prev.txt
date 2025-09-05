@@ -1,0 +1,97 @@
+cmake_minimum_required(VERSION 3.21)
+project(LuaExecutor LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Collect sources automatically like the backup project
+file(GLOB_RECURSE SRC_FILES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/src/*.cpp)
+add_library(LuaExecutor SHARED ${SRC_FILES})
+
+# Basic include paths
+target_include_directories(LuaExecutor PRIVATE
+    ${CMAKE_SOURCE_DIR}/src
+    ${CMAKE_SOURCE_DIR}/src/utils
+    ${CMAKE_SOURCE_DIR}/src/ipc
+    ${CMAKE_SOURCE_DIR}/src/engine
+    ${CMAKE_SOURCE_DIR}/src/memory
+    ${CMAKE_SOURCE_DIR}/src/X4
+)
+
+# Try to detect vcpkg-installed prefixes similar to backup
+set(_CANDIDATE_PREFIXES
+    "${CMAKE_SOURCE_DIR}/vcpkg_installed/x64-windows"
+    "${CMAKE_SOURCE_DIR}/vcpkg_installed/x64-windows-static"
+    "${CMAKE_SOURCE_DIR}/../Phase2/vcpkg_installed/x64-windows"
+    "${CMAKE_SOURCE_DIR}/../phase1/vcpkg_installed/x64-windows"
+)
+
+set(_EXTRA_INCLUDES "")
+set(_EXTRA_LIBS     "")
+
+function(_maybe_add_include inc_path)
+    if (EXISTS "${inc_path}/spdlog/spdlog.h")
+        list(APPEND _EXTRA_INCLUDES "${inc_path}")
+        set(_EXTRA_INCLUDES "${_EXTRA_INCLUDES}" PARENT_SCOPE)
+    endif()
+endfunction()
+
+function(_maybe_add_lib lib_path name out_var)
+    if (EXISTS "${lib_path}/${name}")
+        list(APPEND _EXTRA_LIBS "${lib_path}/${name}")
+        set(_EXTRA_LIBS "${_EXTRA_LIBS}" PARENT_SCOPE)
+        set(${out_var} "${lib_path}/${name}" PARENT_SCOPE)
+    endif()
+endfunction()
+
+set(LUA_LIB "")
+set(MINHOOK_LIB "")
+
+foreach(prefix IN LISTS _CANDIDATE_PREFIXES)
+    if (EXISTS "${prefix}")
+        _maybe_add_include("${prefix}/include")
+        foreach(libdir "${prefix}/lib" "${prefix}/debug/lib")
+            _maybe_add_lib("${libdir}" "spdlog.lib" _dummy)
+            _maybe_add_lib("${libdir}" "imgui.lib" _dummy)
+            _maybe_add_lib("${libdir}" "INIReader.lib" _dummy)
+            _maybe_add_lib("${libdir}" "inih.lib" _dummy)
+            if (NOT LUA_LIB)
+                _maybe_add_lib("${libdir}" "lua.lib" LUA_LIB)
+            endif()
+            if (NOT MINHOOK_LIB)
+                _maybe_add_lib("${libdir}" "minhook.lib" MINHOOK_LIB)
+                if (NOT MINHOOK_LIB)
+                    _maybe_add_lib("${libdir}" "minhook.x64.lib" MINHOOK_LIB)
+                endif()
+                if (NOT MINHOOK_LIB)
+                    _maybe_add_lib("${libdir}" "libMinHook.x64.lib" MINHOOK_LIB)
+                endif()
+            endif()
+        endforeach()
+    endif()
+endforeach()
+
+if (_EXTRA_INCLUDES)
+    target_include_directories(LuaExecutor PRIVATE ${_EXTRA_INCLUDES})
+endif()
+
+if (_EXTRA_LIBS)
+    target_link_libraries(LuaExecutor PRIVATE ${_EXTRA_LIBS})
+endif()
+
+# Always link Vulkan import library
+target_link_libraries(LuaExecutor PRIVATE vulkan-1)
+
+if (LUA_LIB)
+    target_link_libraries(LuaExecutor PRIVATE ${LUA_LIB})
+endif()
+if (MINHOOK_LIB)
+    target_link_libraries(LuaExecutor PRIVATE ${MINHOOK_LIB})
+endif()
+
+if (MSVC)
+    target_compile_definitions(LuaExecutor PRIVATE _CRT_SECURE_NO_WARNINGS WIN32 _WINDOWS LUAEXECUTOR_EXPORTS _WINDLL _USRDLL)
+    target_compile_options(LuaExecutor PRIVATE /utf-8)
+endif()
+
+set_target_properties(LuaExecutor PROPERTIES OUTPUT_NAME "LuaExecutor" SUFFIX ".asi")

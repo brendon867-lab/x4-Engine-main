@@ -1,0 +1,96 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CMake: Configure (Debug)",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "-S", "${workspaceFolder}/Phase2",
+        "-B", "${workspaceFolder}/Phase2/build/debug",
+        "-G", "Ninja",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+        "-DCMAKE_PREFIX_PATH=${workspaceFolder}/Phase2/vcpkg_installed/x64-windows"
+      ],
+      "problemMatcher": ["$msCompile"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "CMake: Build (Debug)",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "--build", "${workspaceFolder}/Phase2/build/debug",
+        "--parallel"
+      ],
+      "problemMatcher": ["$msCompile"],
+      "dependsOn": "CMake: Configure (Debug)",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "CMake: Test (Debug)",
+      "type": "shell",
+      "command": "ctest",
+      "args": [
+        "-C", "Debug",
+        "--test-dir", "${workspaceFolder}/Phase2/build/vs2022",
+        "--output-on-failure"
+      ],
+      "problemMatcher": [],
+      "dependsOn": "CMake: Build (Debug)"
+    },
+    {
+      "label": "Link compile_commands.json (Debug)",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/scripts/make_compile_commands_link.ps1",
+        "-BuildDir", "Phase2/build/debug"
+      ],
+      "problemMatcher": []
+    }
+    ,
+    {
+      "label": "vcpkg: install zlib (Phase2)",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy", "Bypass",
+        "-Command",
+        "if (Test-Path '${workspaceFolder}/vcpkg') { & '${workspaceFolder}/vcpkg/vcpkg.exe' install zlib:x64-windows --overlay-ports='${workspaceFolder}/vcpkg_ports' --triplet x64-windows } elseif (Test-Path '${workspaceFolder}/Phase2/vcpkg') { & '${workspaceFolder}/Phase2/vcpkg/vcpkg.exe' install zlib:x64-windows --triplet x64-windows } else { Write-Host 'vcpkg not found in repo root or Phase2; run bootstrap-vcpkg or set VCPKG_ROOT'; exit 1 }"
+      ],
+      "problemMatcher": []
+    }
+    ,
+    {
+      "label": "Run: Ninja (with VsDevCmd)",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "${workspaceFolder}\\scripts\\run_ninja_with_vsdevcmd.cmd"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    }
+  ]
+}

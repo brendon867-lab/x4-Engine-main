@@ -1,0 +1,435 @@
+Logfile started, time Tue Aug 26 17:47:34 2025
+[General] 0.00 ======================================
+[=ERROR=] 0.00 File I/O: Could not find signature file '.\extensions\sn_mod_support_apis_reworked\t\0001.xml.sig' (there will be no more errors for missing signatures; enable debug filter 'fileio' to get all signature verification failures)
+[General] 0.00 ======================================
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\t\0001.xml' (error: 14)
+[General] 0.00 'NVIDIA GeForce RTX 3080' NVIDIA v577.0.0 (Vulkan 1.4.303) check=1
+[General] 0.00 ======================================
+[=ERROR=] 0.00 ConvertFromVK(VkPresentModeKHR) Unknown mode 1000361000. @Timon
+[General] 0.00 ======================================
+[Init   ] 0.00 Entering startmenu in 7.60 (562021)
+[FileIO ] 3.66 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\ui.xml' (error: 14)
+[General] 3.66 ======================================
+[=ERROR=] 3.66 C:/Program Files (x86)/Steam/steamapps/common/X4 Foundations/.../helper.lua(668): origreadtext(): TextDB lookup failed for (68537, 1000)
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/userdata/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.userdata.Interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 [winpipe UI loader reworked] GetVersionString() = 7.60 (562021)
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 [winpipe UI loader reworked] attempting winpipe_64.dll
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 [winpipe UI loader reworked] loaded successfully
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Redefining the module 'extensions.sn_mod_support_apis_reworked.lua.c_library.winpipe'
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 [winpipe UI loader reworked] GetVersionString() = 7.60 (562021)
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 [winpipe UI loader reworked] loaded successfully
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/named_pipes/library.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Library' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/named_pipes/Pipes.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Pipes' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/named_pipes/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Interface' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/interact_menu/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.interact_menu.Interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/chat_window/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.chat_window.Interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Library.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Tables.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Standalone_Menu.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Standalone_Menu' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Options_Menu.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Options_Menu' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Interface' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/hotkey/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.hotkey.Interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 3.66 ======================================
+[=ERROR=] 3.66 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/lua_interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua_interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 3.66 ======================================
+[General] 9.60 ======================================
+[=ERROR=] 9.60 C:/Program Files (x86)/Steam/steamapps/common/X4 Foundations/extensions/sn_mod_support_apis_reworked/ui/On...(3): (from presentation 'ui/widget/presentations/widget_fullscreen/widget_fullscreen.bgf') Restricted function OnlineGetUserItems() called from non-verified source 'extensions/sn_mod_support_apis_reworked/ui/OnlineGetUserItemsPatch.lua'! Aborting call!
+[General] 9.60 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 C:/Program Files (x86)/Steam/steamapps/common/X4 Foundations/.../helper.lua(668): origreadtext(): TextDB lookup failed for (68537, 1000)
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/userdata/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.userdata.Interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 [winpipe UI loader reworked] GetVersionString() = 7.60 (562021)
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 [winpipe UI loader reworked] attempting winpipe_64.dll
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 [winpipe UI loader reworked] loaded successfully
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Redefining the module 'extensions.sn_mod_support_apis_reworked.lua.c_library.winpipe'
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 [winpipe UI loader reworked] GetVersionString() = 7.60 (562021)
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 [winpipe UI loader reworked] loaded successfully
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/named_pipes/library.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Library' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/named_pipes/Pipes.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Pipes' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/named_pipes/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Interface' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/interact_menu/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.interact_menu.Interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/chat_window/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.chat_window.Interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Library.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Tables.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Standalone_Menu.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Standalone_Menu' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Options_Menu.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Options_Menu' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/simple_menu/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Interface' due because of the following error: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/hotkey/Interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua.hotkey.Interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error while executing the Lua script 'extensions/sn_mod_support_apis_reworked/ui/lua_interface.lua' for addon 'sn_mod_support_apis_reworked': '[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:178: Failed to define module 'extensions.sn_mod_support_apis_reworked.lua_interface' due because of the following error: module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll''
+[General] 0.00 ======================================
+[Init   ] 0.00 Starting new game using gamestart 'tutorial_missions' in 7.60 (562021)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\chat_window_api.xml' (error: 14)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\hotkey_api.xml' (error: 14)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\interact_menu_api.xml' (error: 14)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\lua_loader.xml' (error: 14)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\named_pipes.xml' (error: 14)
+[General] 0.00 ======================================
+[=ERROR=] 0.00 extensions\sn_mod_support_apis_reworked\md\Named_Pipes.xml(47): Error while parsing expression: '@' cannot be combined with '?'
+* Input: @event.param3?
+* Pos:                ^
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 extensions\sn_mod_support_apis_reworked\md\Named_Pipes.xml(48): Error while parsing expression: '@' cannot be combined with '?'
+* Input: @event.param.$cue?
+* Pos:                    ^
+[General] 0.00 ======================================
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\pipe_server_host.xml' (error: 14)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\pipe_server_lib.xml' (error: 14)
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Cue 'Server_Reader' would instantiate without either an event condition or a check interval. MD script 'extensions\sn_mod_support_apis_reworked\md\Pipe_Server_Lib.xml', line 5
+[General] 0.00 ======================================
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\simple_menu_api.xml' (error: 14)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\simple_menu_options.xml' (error: 14)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\time_api.xml' (error: 14)
+[FileIO ] 0.00 File I/O: Failed to verify the file signature for file '.\extensions\sn_mod_support_apis_reworked\md\userdata.xml' (error: 14)
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Non-library cue referenced by cue md.Pipe_Server_Host.Server_Reader: ref = md.Pipe_Server_Lib.Server_Reader
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error in MD cue md.Simple_Menu_Options.Reset_On_Lua_Reload2: Property lookup failed: md.Simple_Menu_API.Reloaded
+* Expression: md.Simple_Menu_API.Reloaded
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error in MD cue md.Simple_Menu_Options.Reset_On_Lua_Reload2: Evaluated value 'null' is not of type cue
+* Expression: md.Simple_Menu_API.Reloaded
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error in MD cue md.Pipe_Server_Lib.Retry: Property lookup failed: $retry
+* Expression: $retry
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error in MD cue md.Pipe_Server_Lib.Poll: Property lookup failed: $server_connected
+* Expression: $server_connected
+[General] 0.00 ======================================
+[General] 0.00 ======================================
+[=ERROR=] 0.00 Error in MD cue md.Pipe_Server_Lib.Retry: Property lookup failed: $Pipe_Name
+* Expression: table[$pipe = $Pipe_Name, $cue = Check_Callback]
+* Action: <signal_cue_instantly>, line 44
+[General] 0.00 ======================================
+[Scripts] 0.00 *** Context:md.Scenario_Tutorials.Tutorial_Init: Setup for GameStart_Tutorial
+[Scripts] 0.00 *** Context:md.Scenario_Tutorials.Tutorial_Init: Created flight instructor Jace Winger with voice page 10190
+[Scripts] 0.03 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb70>: UI triggered - param: Lua_Loader - param2: Priority_Ready - param3: null
+[Scripts] 0.03 *** Context:md.GenericMissions.Manager: Generic missions are disabled
+[Scripts] 0.03 *** Context:md.Scenario_Tutorials.UpdateHintInputMethod: Input method changed from null to 1
+[Scripts] 0.03 *** Context:md.Scenario_Tutorials.UpdateHint<inst:eb72>: UpdateHint
+[Scripts] 0.03 *** Context:md.Scenario_Tutorials.UpdateHint<inst:eb72>: $menuhintid null
+[Scripts] 0.03 *** Context:md.Scenario_Tutorials.UpdateHint<inst:eb72>: $HintText null
+[Scripts] 0.03 *** Context:md.Scenario_Tutorials.UpdateHint<inst:eb72>: $hintid null
+[Scripts] 0.03 *** Context:md.Scenario_Tutorials.UpdateHint<inst:eb72>: $HintPosition 1
+[General] 0.03 ======================================
+[=ERROR=] 0.03 Error while executing onEvent script for event: Lua_Loader.Load.
+Errormessage: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.userdata.Interface' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll'
+[General] 0.03 ======================================
+[Scripts] 0.04 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb7a>: UI triggered - param: Lua_Loader - param2: Ready - param3: null
+[Scripts] 0.04 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb7b>: UI triggered - param: hintcleared - param2: all - param3: null
+[General] 0.04 ======================================
+[=ERROR=] 0.04 Error while executing onEvent script for event: Lua_Loader.Load.
+Errormessage: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.chat_window.Interface' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll'
+[General] 0.04 ======================================
+[General] 0.04 ======================================
+[=ERROR=] 0.04 Error while executing onEvent script for event: Lua_Loader.Load.
+Errormessage: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.hotkey.Interface' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll'
+[General] 0.04 ======================================
+[General] 0.04 ======================================
+[=ERROR=] 0.04 Error while executing onEvent script for event: Lua_Loader.Load.
+Errormessage: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.interact_menu.Interface' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll'
+[General] 0.04 ======================================
+[General] 0.04 ======================================
+[=ERROR=] 0.04 Error while executing onEvent script for event: Lua_Loader.Load.
+Errormessage: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Interface' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.named_pipes.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll'
+[General] 0.04 ======================================
+[General] 0.04 ======================================
+[=ERROR=] 0.04 Error while executing onEvent script for event: Lua_Loader.Load.
+Errormessage: [string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Interface' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Tables' as it encountered an error whilst being defined.
+[string "extensions/sn_mod_support_apis_reworked/ui/Lu..."]:47: Failed to require the module 'extensions.sn_mod_support_apis_reworked.lua.simple_menu.Library' as it encountered an error whilst being defined.
+module 'extensions.sn_mod_support_apis_reworked.lua.Library' not found:
+	no field package.preload['extensions.sn_mod_support_apis_reworked.lua.Library']
+	no file 'C:\Program Files (x86)\Steam\steamapps\common\X4 Foundations\lua\test'
+	no file 'ui\core\lualibs\extensions\sn_mod_support_apis_reworked\lua\Library_64.dll'
+[General] 0.04 ======================================
+[Scripts] 0.06 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb7d>: UI triggered - param: Lua_Loader - param2: Loaded extensions.sn_mod_support_apis_reworked.lua.time.Interface - param3: null
+[Scripts] 0.06 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb7e>: UI triggered - param: Lua_Loader - param2: Loaded extensions.sn_mod_support_apis_reworked.lua.time.Pipe_Time - param3: null
+[Scripts] 0.09 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb80>: UI triggered - param: Time - param2: Frame_Advanced - param3: 9.8686
+[Scripts] 0.12 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb82>: UI triggered - param: Time - param2: Frame_Advanced - param3: 9.89771
+[Scripts] 0.15 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb84>: UI triggered - param: Time - param2: Frame_Advanced - param3: 9.92573
+[Scripts] 0.18 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb86>: UI triggered - param: Time - param2: Frame_Advanced - param3: 9.95772
+[Scripts] 0.22 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb88>: UI triggered - param: Time - param2: Frame_Advanced - param3: 9.989
+[Scripts] 0.25 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb8a>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.0213
+[Scripts] 0.28 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb8c>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.0534
+[Scripts] 0.31 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb8e>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.0862
+[Scripts] 0.35 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb90>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.1192
+[Scripts] 0.35 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb92>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.1521
+[Scripts] 0.36 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb94>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.1593
+[Scripts] 0.37 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb96>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.1657
+[Scripts] 0.37 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb98>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.1722
+[Scripts] 0.38 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb9a>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.1791
+[Scripts] 0.39 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb9c>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.1867
+[Scripts] 0.40 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eb9e>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.1958
+[Scripts] 0.41 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eba0>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2057
+[Scripts] 0.41 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eba2>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2129
+[Scripts] 0.42 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eba4>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2196
+[Scripts] 0.43 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eba6>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2267
+[Scripts] 0.44 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:eba8>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2336
+[Scripts] 0.44 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebaa>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2402
+[Scripts] 0.45 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebac>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2466
+[Scripts] 0.45 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebae>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2534
+[Scripts] 0.46 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebb0>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2601
+[Scripts] 0.47 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebb2>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2667
+[Scripts] 0.48 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebb4>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2737
+[Scripts] 0.48 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebb6>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2815
+[Scripts] 0.49 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebb8>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.2891
+[Scripts] 0.50 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebba>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.296
+[Scripts] 0.51 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebbc>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3031
+[Scripts] 0.51 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebbe>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3115
+[Scripts] 0.52 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebc0>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3201
+[Scripts] 0.53 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebc2>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3275
+[Scripts] 0.54 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebc4>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.334
+[Scripts] 0.54 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebc6>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3406
+[Scripts] 0.55 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebc8>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.347
+[Scripts] 0.55 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebca>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3532
+[Scripts] 0.56 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebcc>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3599
+[Scripts] 0.57 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebce>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3674
+[Scripts] 0.58 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebd0>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3738
+[Scripts] 0.58 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebd2>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3801
+[Scripts] 0.59 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebd4>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3866
+[Scripts] 0.59 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebd6>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3928
+[Scripts] 0.60 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebd8>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.3991
+[Scripts] 0.61 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebda>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4054
+[Scripts] 0.61 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebdc>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4118
+[Scripts] 0.62 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebde>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4181
+[Scripts] 0.63 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebe0>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4253
+[Scripts] 0.63 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebe2>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4319
+[Scripts] 0.64 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebe4>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.439
+[Scripts] 0.65 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebe6>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4472
+[Scripts] 0.66 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebe8>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.454
+[Scripts] 0.66 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebea>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4618
+[Scripts] 0.67 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebec>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4694
+[Scripts] 0.68 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebee>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4773
+[Scripts] 0.69 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebf0>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4848
+[Scripts] 0.69 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebf2>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4925
+[Scripts] 0.70 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebf4>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.4997
+[Scripts] 0.71 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebf6>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5069
+[Scripts] 0.72 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebf8>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5158
+[Scripts] 0.73 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebfa>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.523
+[Scripts] 0.73 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebfc>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5306
+[Scripts] 0.74 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ebfe>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5376
+[Scripts] 0.75 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec00>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5443
+[Scripts] 0.75 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec02>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5509
+[Scripts] 0.76 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec04>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5576
+[Scripts] 0.77 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec06>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5643
+[Scripts] 0.77 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec08>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5712
+[Scripts] 0.78 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec0a>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5779
+[Scripts] 0.79 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec0c>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5844
+[Scripts] 0.79 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec0e>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5916
+[Scripts] 0.80 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec10>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.5984
+[Scripts] 0.81 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec12>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6058
+[Scripts] 0.82 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec14>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.614
+[Scripts] 0.82 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec16>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6217
+[Scripts] 0.83 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec18>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6297
+[Scripts] 0.85 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec1a>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6398
+[Scripts] 0.85 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec1c>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6501
+[Scripts] 0.86 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec1e>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6587
+[Scripts] 0.87 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec20>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6677
+[Scripts] 0.88 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec22>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6782
+[Scripts] 0.89 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec24>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6872
+[Scripts] 0.90 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec26>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.6945
+[Scripts] 0.90 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec28>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7016
+[Scripts] 0.91 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec2a>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7091
+[Scripts] 0.92 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec2c>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7176
+[Scripts] 0.93 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec2e>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7247
+[Scripts] 0.93 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec30>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7317
+[Scripts] 0.94 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec32>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7384
+[Scripts] 0.95 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec34>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7457
+[Scripts] 0.96 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec36>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7541
+[Scripts] 0.97 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec38>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7624
+[Scripts] 0.97 *** Context:md.Scenario_Tutorials.UITriggerDebug<inst:ec3a>: UI triggered - param: Time - param2: Frame_Advanced - param3: 10.7702

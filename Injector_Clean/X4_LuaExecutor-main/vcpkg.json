@@ -1,0 +1,24 @@
+{
+  "name": "x4-injector-integrated",
+  "version": "1.0.0",
+  "dependencies": [
+    {
+      "name": "imgui",
+        "features": [
+            "docking-experimental",
+            "win32-binding",
+            "vulkan-binding"
+        ]
+    },
+    {
+        "name": "inih",
+        "features": [
+            "cpp"
+        ]
+    },
+    "minhook",
+    "nlohmann-json",
+    "spdlog",
+    "lua"
+  ]
+}

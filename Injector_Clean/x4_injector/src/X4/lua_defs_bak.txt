@@ -1,0 +1,6 @@
+Backup of lua pointer declarations and lua.cpp before conversion
+
+Files backed up:
+- include/X4/lua.h
+- src/X4/lua.h
+- src/X4/lua.cpp
